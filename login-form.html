@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FORM 4</title>
+    <link rel="stylesheet" href="form-4.css">
+    <style>
+        h2::after {
+            content: " ";
+            display: block;
+            height: 2px;
+            width: 50px;
+            background-image: linear-gradient(to right, #7f95d1, #8781c7, #9764b9);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+
+        <form action="">
+            <h2>REGISTRATION</h1>
+                <div class="columns">
+                    <div class="cols">
+                        <label for="fname">FULL NAME</label><br>
+                        <input type="text" id="fname" name="fname" placeholder="Enter your name">
+                    </div>
+                    <div class="cols">
+                        <label for="uname">USERNAME</label><br>
+                        <input type="text" id="uname" name="uname" placeholder="Enter your username">
+                    </div>
+
+                </div>
+
+                <div class="columns">
+                    <div class="cols">
+                        <label for="email">E-MAIL</label><br>
+                        <input type="text" id="email" name="email" placeholder="Enter your email">
+                    </div>
+                    <div class="cols">
+                        <label for="phno">PHONE NUMBER</label><br>
+                        <input type="text" id="phno" name="phno" placeholder="Enter your number">
+                    </div>
+
+                </div>
+
+                <div class="columns">
+                    <div class="cols">
+                        <label for="idtype">PASSWORD</label><br>
+                        <input type="text" id="idtype" name="idtype" placeholder="Enter your password">
+                    </div>
+                    <div class="cols">
+                        <label for="idno">CONFIRM PASSWORD</label><br>
+                        <input type="text" id="idno" name="idno" placeholder="Enter your password">
+                    </div>
+
+                </div>
+                <div class="">
+                    <div>
+                        <label for="gender">GENDER</label>
+                    </div><br>
+                    <div class="radio-inputs">
+                        <div><input type="radio" id="male" name="gender" value="male">
+                            <label for="male">MALE</label>
+                        </div>
+                        <div><input type="radio" id="female" name="gender" value="female">
+                            <label for="female">FEMALE</label>
+                        </div>
+                        <div><input type="radio" id="other" name="gender" value="others">
+                            <label for="other">PREFER NOT TO SAY</label>
+                        </div>
+                    </div><br>
+                    <div><input type="submit" value="Register"> </div>
+
+        </form>
+    </div>
+</body>
+
+</html>

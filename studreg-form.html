@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="form-3.css">
+    <title>Form3</title>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Registration Form</h1>
+        <h4>Fill out the form carefully for registration</h4>
+        <hr>
+        <form action="">
+            <div>
+                <label>Student Name</label>
+                <div class="name">
+                    <div><input type="text"><br>
+                        <p>First Name</p>
+                    </div>
+                    <div><input type="text"><br>
+                        <p>Middle Name</p>
+                    </div>
+                    <div><input type="text"><br>
+                        <p>Last Name</p>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="row1">
+                    <label>Birth Date</label>
+                    <div class="row2">
+                        <div><select required>
+                                <option value="" disabled selected hidden>Please</option>
+                                <option value="">January</option>
+                                <option value="">February</option>
+                                <option value="">March</option>
+                                <option value="">April</option>
+                                <option value="">May</option>
+                                <option value="">June</option>
+                                <option value="">July</option>
+                                <option value="">August</option>
+                                <option value="">September</option>
+                                <option value="">October</option>
+                                <option value="">November</option>
+                                <option value="">December</option>
+                            </select></div>
+                            <p style="display: inline;">month</p>
+                        <div><select required>
+                                <option value="" disabled selected hidden>Please</option>
+                                <option value="">01</option>
+                                <option value="">02</option>
+                                <option value="">03</option>
+                                <option value="">04</option>
+                                <option value="">05</option>
+                            </select></div>
+                            <p style="display: inline;">day</p>
+                        <div><select required>
+                                <option value="" disabled selected hidden>Please</option>
+                                <option value="">2000</option>
+                                <option value="">2001</option>
+                                <option value="">2002</option>
+                            </select></div>
+                            <p style="display: inline;">year</p>
+                    </div>
+                </div>
+                <div class="row1">
+                    <label>Gender</label><br>
+                    <select name="" id="">
+                        <option value="" disabled selected hidden>Please Select</option>
+                        <option value="">Male</option>
+                        <option value="">Female</option>
+                        <option value="">Others</option>
+                    </select>
+                </div>
+            </div><br>
+
+            <div>
+                <label>Address</label><br>
+                <input type="text">
+                <p>Street Address</p>
+
+                <input type="text">
+                <p>Street Address Line2</p>
+                <div class="address">
+                    <div class="address1"> <input type="text" name="" id="">
+                        <p>City</p>
+                    </div>
+                    <div class="address1"> <input type="text" name="" id="">
+                        <p>State</p>
+                    </div>
+                </div>
+                <input type="text" name="" id="">
+                <p>Postal / Zip Code</p>
+            </div>
+
+            <div class="contact">
+                <div class="contact1">
+                    <label>Student E-mail</label>
+                    <input type="email" placeholder="ex: myname@example.com">
+                    <p>example@example.com</p>
+                </div>
+                <div class="contact1">
+                    <label>Mobile Number</label>
+                    <input type="tel" placeholder="0000-000-0000">
+                </div>
+            </div><br>
+
+            <div class="contact">
+                <div class="contact1">
+                    <label>Phone Number</label>
+                    <input type="tel" placeholder="0000-000-0000">
+                </div>
+                <div class="contact1">
+                    <label>Work Number</label>
+                    <input type="tel" placeholder="0000-000-0000">
+                </div>
+            </div><br>
+
+            <div class="company-course">
+                <div class="c1">
+                    <label>Company</label>
+                    <input type="text" placeholder="">
+                </div>
+                <div class="c1">
+                    <label>Courses</label>
+                    <select>
+                        <option>Please Select</option>
+                    </select>
+                </div>
+            </div>
+
+            <div>
+                <label>Additional Comments</label><br>
+                <textarea></textarea>
+            </div><br>
+
+            <div style="text-align: center;">
+                <button type="submit">Submit</button>
+            </div>
+        </form>
+    </div>
+</body>
+
+</html>
